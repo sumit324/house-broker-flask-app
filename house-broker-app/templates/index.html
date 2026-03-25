@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Broker</title>
+</head>
+<body>
+    <h1>Available Houses</h1>
+
+    <a href="/add">Add House</a>
+
+    <ul>
+        {% for house in houses %}
+            <li>
+                {{ house.title }} - {{ house.location }} - ₹{{ house.price }}
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
