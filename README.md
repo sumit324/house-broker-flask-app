@@ -1,11 +1,11 @@
-# 🏠 Flask House Broker Application (3-Tier + Docker)
+# Flask House Broker Application (3-Tier + Docker)
 
 A **complete 3-tier web application** built using **Flask (Python)**, **MySQL**, and **Docker**.  
 This project allows users to **add and view property listings** with a clean architecture and containerized setup.
 
 ---
 
-# 📌 Table of Contents
+#  Table of Contents
 
 - Project Overview
 - Features
@@ -22,7 +22,7 @@ This project allows users to **add and view property listings** with a clean arc
 
 ---
 
-# 🚀 Project Overview
+# Project Overview
 
 This is a **real estate / house broker system** where users can:
 
@@ -34,17 +34,17 @@ The application follows **3-tier architecture**:
 
 ---
 
-# ✨ Features
+#  Features
 
-- ➕ Add house/property  
-- 📋 View all properties  
-- 💾 MySQL database storage  
-- 🐳 Dockerized environment  
-- ⚡ Simple UI using Jinja templates  
+-  Add house/property  
+-  View all properties  
+-  MySQL database storage  
+-  Dockerized environment  
+-  Simple UI using Jinja templates  
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 - **Backend:** Flask (Python)
 - **Frontend:** HTML, Jinja2
@@ -58,7 +58,7 @@ The application follows **3-tier architecture**:
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 house-broker-app/
 │
@@ -82,7 +82,7 @@ house-broker-app/
 
 ---
 
-# ⚙️ Prerequisites
+#  Prerequisites
 
 Make sure you have installed:
 
